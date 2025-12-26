@@ -1,0 +1,42 @@
+/* style.css */
+:root {
+    --primary-color: #0056b3; /* Trustworthy Blue */
+    --accent-color: #ffc107;  /* Attention-grabbing Yellow for CTAs */
+    --text-dark: #333;
+    --text-light: #f4f4f4;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Helvetica Neue', Arial, sans-serif; line-height: 1.6; color: var(--text-dark); }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* Navigation */
+header { background: #fff; border-bottom: 1px solid #ddd; position: sticky; top: 0; z-index: 1000; }
+nav { display: flex; justify-content: space-between; align-items: center; padding: 1rem 5%; max-width: 1200px; margin: auto; }
+.logo { font-size: 1.5rem; font-weight: bold; color: var(--primary-color); }
+.nav-links { display: flex; gap: 20px; }
+.nav-links a { font-weight: 500; transition: color 0.3s; }
+.nav-links a:hover { color: var(--primary-color); }
+.cta-btn { background: var(--primary-color); color: #fff; padding: 0.5rem 1rem; border-radius: 5px; }
+
+/* Hero Section (Great for Ads) */
+.hero { background: var(--text-dark); color: #fff; padding: 4rem 1rem; text-align: center; }
+.hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+.hero p { font-size: 1.2rem; margin-bottom: 2rem; }
+.hero-btn { background: var(--accent-color); color: var(--text-dark); padding: 10px 20px; font-weight: bold; border-radius: 5px; }
+
+/* Layouts */
+.container { max-width: 1000px; margin: auto; padding: 2rem 1rem; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+.card { border: 1px solid #ddd; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.card h3 { color: var(--primary-color); margin-bottom: 10px; }
+
+/* Footer */
+footer { background: #222; color: #fff; padding: 2rem 0; text-align: center; margin-top: 3rem; }
+footer a { color: var(--accent-color); }
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .nav-links { display: none; } /* Hide menu on mobile for simplicity in this demo */
+}

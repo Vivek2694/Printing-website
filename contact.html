@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Get a Printing Quote</title>
+    <meta name="description" content="Contact us for a custom printing quote. Visit our shop or call us today.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">PrintMaster Legacy</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">Our Legacy</a></li>
+                <li><a href="contact.html" class="cta-btn">Get a Quote</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Contact Us</h1>
+        <div class="grid-3">
+            <div>
+                <h3>Visit Our Shop</h3>
+                <p>123 Print Street, Industrial Area<br>Your City, State, Zip</p>
+                <br>
+                <h3>Call Us</h3>
+                <p><a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                <br>
+                <h3>Email</h3>
+                <p>sales@printmasterlegacy.com</p>
+            </div>
+            
+            <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="card">
+                <h3>Send a Message</h3>
+                <label>Name:</label><br>
+                <input type="text" name="name" required style="width:100%; padding:8px; margin-bottom:10px;">
+                
+                <label>Email:</label><br>
+                <input type="email" name="email" required style="width:100%; padding:8px; margin-bottom:10px;">
+                
+                <label>Service Needed:</label><br>
+                <select name="service" style="width:100%; padding:8px; margin-bottom:10px;">
+                    <option>Business Cards</option>
+                    <option>Banners</option>
+                    <option>Flyers</option>
+                    <option>Other</option>
+                </select>
+                
+                <label>Message:</label><br>
+                <textarea name="message" rows="4" style="width:100%; padding:8px; margin-bottom:10px;"></textarea>
+                
+                <button type="submit" class="cta-btn" style="border:none; cursor:pointer; width:100%;">Send Request</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 PrintMaster Legacy. All rights reserved.</p>
+        <p><a href="privacy.html">Privacy Policy</a></p>
+    </footer>
+
+</body>
+</html>
